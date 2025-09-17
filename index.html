@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="id" style="scroll-behavior: smooth;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamus Lengkap Tag HTML</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #0d6efd;
+            --text-color: #212529;
+            --bg-color: #f8f9fa;
+            --surface-color: #ffffff;
+            --border-color: #dee2e6;
+            --header-bg: #e9ecef;
+            --code-bg: #e9ecef;
+            --code-color: #d63384;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            background-color: var(--surface-color);
+            padding: 20px 40px 40px 40px;
+            border-radius: 10px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+            margin-top: 30px;
+            margin-bottom: 30px;
+        }
+
+        h1, h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 10px;
+            scroll-margin-top: 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            font-size: 2.5em;
+        }
+        
+        h2 {
+            font-size: 1.8em;
+            margin-top: 50px;
+        }
+        .table-wrapper {
+            overflow-x: auto;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            white-space: nowrap;
+        }
+
+        th, td {
+            padding: 14px 18px;
+            border-bottom: 1px solid var(--border-color);
+            text-align: left;
+            vertical-align: top;
+            white-space: normal;
+        }
+        
+        td:first-child {
+            white-space: nowrap;
+        }
+
+        thead th {
+            background-color: var(--header-bg);
+            font-weight: 600;
+            position: sticky;
+            top: 0;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        
+        tbody tr:hover {
+            background-color: #e9ecef;
+        }
+
+        code {
+            background-color: var(--code-bg);
+            padding: 3px 6px;
+            border-radius: 4px;
+            font-family: "SF Mono", "Courier New", Courier, monospace;
+            color: var(--code-color);
+            font-size: 0.9em;
+        }
+
+        nav.toc {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+        }
+        
+        nav.toc h3 {
+            margin-top: 0;
+            text-align: center;
+        }
+
+        nav.toc ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        nav.toc a {
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: 500;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.9em;
+            color: #6c757d;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>📖 Kamus Lengkap Tag HTML</h1>
+
+        <nav class="toc">
+            <h3>Daftar Isi</h3>
+            <ul>
+                <li><a href="#struktur-dasar">Struktur Dasar</a></li>
+                <li><a href="#struktur-konten">Struktur Konten</a></li>
+                <li><a href="#teks">Teks</a></li>
+                <li><a href="#daftar">Daftar</a></li>
+                <li><a href="#tabel">Tabel</a></li>
+                <li><a href="#formulir">Formulir</a></li>
+                <li><a href="#media">Media</a></li>
+            </ul>
+        </nav>
+
+        <h2 id="struktur-dasar">Dasar & Struktur Dokumen</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tag HTML</th>
+                        <th>Definisi</th>
+                        <th>Penjelasan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><code>&lt;!DOCTYPE html&gt;</code></td><td>Deklarasi Tipe Dokumen</td><td>Menentukan bahwa dokumen adalah HTML5. Wajib ada di baris pertama.</td></tr>
+                    <tr><td><code>&lt;html&gt;</code></td><td>Elemen Root</td><td>Elemen pembungkus utama untuk semua konten halaman.</td></tr>
+                    <tr><td><code>&lt;head&gt;</code></td><td>Kepala Dokumen</td><td>Berisi metadata (data tentang data), seperti judul, link ke CSS, dan script.</td></tr>
+                    <tr><td><code>&lt;body&gt;</code></td><td>Badan Dokumen</td><td>Berisi semua konten yang terlihat oleh pengguna.</td></tr>
+                    <tr><td><code>&lt;title&gt;</code></td><td>Judul Halaman</td><td>Menentukan judul yang muncul di tab browser. Penting untuk SEO.</td></tr>
+                    <tr><td><code>&lt;meta&gt;</code></td><td>Metadata</td><td>Menyediakan metadata seperti charset, viewport, keywords, dan deskripsi halaman.</td></tr>
+                    <tr><td><code>&lt;link&gt;</code></td><td>Link Eksternal</td><td>Menghubungkan ke sumber daya eksternal, paling sering file stylesheet (CSS).</td></tr>
+                    <tr><td><code>&lt;style&gt;</code></td><td>Style Internal</td><td>Digunakan untuk menulis kode CSS langsung di dalam dokumen HTML.</td></tr>
+                    <tr><td><code>&lt;script&gt;</code></td><td>Script</td><td>Menyematkan atau merujuk ke kode JavaScript yang bisa dieksekusi.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 id="struktur-konten">Struktur Konten & Semantik</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tag HTML</th>
+                        <th>Definisi</th>
+                        <th>Penjelasan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><code>&lt;div&gt;</code></td><td>Division (Pembagi)</td><td>Kontainer generik (block-level) untuk mengelompokkan elemen. Sering digunakan untuk layout.</td></tr>
+                    <tr><td><code>&lt;span&gt;</code></td><td>Span (Rentang)</td><td>Kontainer generik sebaris (inline-level) untuk menata gaya sebagian kecil teks.</td></tr>
+                    <tr><td><code>&lt;header&gt;</code></td><td>Header Halaman/Seksi</td><td>Mendefinisikan bagian kepala untuk dokumen atau sebuah seksi (biasanya berisi logo, navigasi).</td></tr>
+                    <tr><td><code>&lt;footer&gt;</code></td><td>Footer Halaman/Seksi</td><td>Mendefinisikan bagian kaki (biasanya berisi info kontak, copyright).</td></tr>
+                    <tr><td><code>&lt;nav&gt;</code></td><td>Navigasi</td><td>Mendefinisikan sebuah blok yang berisi link-link navigasi.</td></tr>
+                    <tr><td><code>&lt;main&gt;</code></td><td>Konten Utama</td><td>Menandai konten utama dan unik dari sebuah halaman. Sebaiknya hanya ada satu per halaman.</td></tr>
+                    <tr><td><code>&lt;section&gt;</code></td><td>Seksi</td><td>Mengelompokkan konten yang terkait secara tematik.</td></tr>
+                    <tr><td><code>&lt;article&gt;</code></td><td>Artikel</td><td>Untuk konten mandiri yang bisa didistribusikan ulang (misal: postingan blog, berita).</td></tr>
+                    <tr><td><code>&lt;aside&gt;</code></td><td>Konten Sampingan</td><td>Untuk konten yang tidak secara langsung berhubungan dengan konten utama (misal: sidebar, iklan).</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 id="teks">Teks</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tag HTML</th>
+                        <th>Definisi</th>
+                        <th>Penjelasan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><code>&lt;h1&gt;</code>-<code>&lt;h6&gt;</code></td><td>Heading</td><td>Judul level 1 (paling penting) hingga 6 (paling tidak penting).</td></tr>
+                    <tr><td><code>&lt;p&gt;</code></td><td>Paragraf</td><td>Mendefinisikan sebuah paragraf teks.</td></tr>
+                    <tr><td><code>&lt;a&gt;</code></td><td>Anchor (Link)</td><td>Membuat hyperlink ke halaman lain. Atribut utama: <code>href</code>.</td></tr>
+                    <tr><td><code>&lt;strong&gt;</code></td><td>Penting</td><td>Menandai teks yang sangat penting (ditampilkan tebal).</td></tr>
+                    <tr><td><code>&lt;b&gt;</code></td><td>Bold</td><td>Membuat teks tebal secara visual tanpa menambah tingkat kepentingan.</td></tr>
+                    <tr><td><code>&lt;em&gt;</code></td><td>Penekanan</td><td>Memberi penekanan pada teks (ditampilkan miring).</td></tr>
+                    <tr><td><code>&lt;i&gt;</code></td><td>Italic</td><td>Membuat teks miring secara visual (misal: untuk istilah asing).</td></tr>
+                    <tr><td><code>&lt;br&gt;</code></td><td>Break (Pindah Baris)</td><td>Memaksa pindah ke baris baru.</td></tr>
+                    <tr><td><code>&lt;hr&gt;</code></td><td>Horizontal Rule</td><td>Membuat garis horizontal untuk memisahkan konten.</td></tr>
+                    <tr><td><code>&lt;blockquote&gt;</code></td><td>Blok Kutipan</td><td>Untuk kutipan panjang yang berasal dari sumber lain.</td></tr>
+                    <tr><td><code>&lt;code&gt;</code></td><td>Kode</td><td>Menampilkan sebaris potongan kode komputer.</td></tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <h2 id="daftar">Daftar (Lists)</h2>
+        <div class="table-wrapper">
+             <table>
+                <thead>
+                    <tr>
+                        <th>Tag HTML</th>
+                        <th>Definisi</th>
+                        <th>Penjelasan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><code>&lt;ul&gt;</code></td><td>Unordered List</td><td>Membuat daftar tak berurut (bullet points).</td></tr>
+                    <tr><td><code>&lt;ol&gt;</code></td><td>Ordered List</td><td>Membuat daftar berurut (bernomor).</td></tr>
+                    <tr><td><code>&lt;li&gt;</code></td><td>List Item</td><td>Mendefinisikan setiap item di dalam <code>&lt;ul&gt;</code> atau <code>&lt;ol&gt;</code>.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 id="tabel">Tabel</h2>
+        <div class="table-wrapper">
+             <table>
+                <thead>
+                    <tr>
+                        <th>Tag HTML</th>
+                        <th>Definisi</th>
+                        <th>Penjelasan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><code>&lt;table&gt;</code></td><td>Tabel</td><td>Pembungkus utama untuk membuat tabel data.</td></tr>
+                    <tr><td><code>&lt;thead&gt;</code></td><td>Table Head</td><td>Mengelompokkan konten kepala tabel.</td></tr>
+                    <tr><td><code>&lt;tbody&gt;</code></td><td>Table Body</td><td>Mengelompokkan konten badan tabel.</td></tr>
+                    <tr><td><code>&lt;tr&gt;</code></td><td>Table Row</td><td>Membuat sebuah baris dalam tabel.</td></tr>
+                    <tr><td><code>&lt;th&gt;</code></td><td>Table Header</td><td>Membuat sel header (judul kolom), teksnya tebal dan di tengah.</td></tr>
+                    <tr><td><code>&lt;td&gt;</code></td><td>Table Data</td><td>Membuat sel data biasa.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 id="formulir">Formulir (Forms)</h2>
+        <div class="table-wrapper">
+             <table>
+                <thead>
+                    <tr>
+                        <th>Tag HTML</th>
+                        <th>Definisi</th>
+                        <th>Penjelasan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><code>&lt;form&gt;</code></td><td>Formulir</td><td>Kontainer untuk inputan pengguna yang akan dikirim ke server.</td></tr>
+                    <tr><td><code>&lt;input&gt;</code></td><td>Input</td><td>Elemen input serbaguna (tipe: <code>text</code>, <code>password</code>, <code>checkbox</code>, <code>radio</code>, <code>submit</code>, dll).</td></tr>
+                    <tr><td><code>&lt;textarea&gt;</code></td><td>Area Teks</td><td>Membuat input teks multi-baris.</td></tr>
+                    <tr><td><code>&lt;button&gt;</code></td><td>Tombol</td><td>Membuat tombol yang dapat diklik.</td></tr>
+                    <tr><td><code>&lt;label&gt;</code></td><td>Label</td><td>Menghubungkan teks label dengan elemen input untuk aksesibilitas yang lebih baik.</td></tr>
+                    <tr><td><code>&lt;select&gt;</code></td><td>Pilihan</td><td>Membuat daftar pilihan dropdown.</td></tr>
+                    <tr><td><code>&lt;option&gt;</code></td><td>Opsi Pilihan</td><td>Mendefinisikan sebuah pilihan di dalam <code>&lt;select&gt;</code>.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 id="media">Media & Konten Sematan</h2>
+        <div class="table-wrapper">
+             <table>
+                <thead>
+                    <tr>
+                        <th>Tag HTML</th>
+                        <th>Definisi</th>
+                        <th>Penjelasan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><code>&lt;img&gt;</code></td><td>Image (Gambar)</td><td>Menampilkan gambar. Atribut wajib: <code>src</code> dan <code>alt</code>.</td></tr>
+                    <tr><td><code>&lt;audio&gt;</code></td><td>Audio</td><td>Menyematkan konten suara.</td></tr>
+                    <tr><td><code>&lt;video&gt;</code></td><td>Video</td><td>Menyematkan konten video.</td></tr>
+                    <tr><td><code>&lt;iframe&gt;</code></td><td>Inline Frame</td><td>Menampilkan halaman web lain di dalam halaman saat ini (misal: Google Maps, video YouTube).</td></tr>
+                    <tr><td><code>&lt;canvas&gt;</code></td><td>Kanvas</td><td>Area untuk menggambar grafis secara dinamis menggunakan JavaScript.</td></tr>
+                    <tr><td><code>&lt;svg&gt;</code></td><td>Scalable Vector Graphics</td><td>Menampilkan gambar berbasis vektor yang bisa diskalakan tanpa pecah.</td></tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <footer>
+            <p>Dibuat sebagai referensi lengkap untuk belajar HTML5. <a href="#">Kembali ke atas</a></p>
+        </footer>
+    </div>
+
+</body>
+</html>
